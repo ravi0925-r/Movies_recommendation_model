@@ -1,0 +1,16 @@
+env/
+venv/
+myenv/
+.venv/
+.env
+*.pkl
+
+__pycache__/
+*.pyc
+
+.vscode/
+
+.ipynb_checkpoints/
+
+.DS_Store
+Thumbs.db
